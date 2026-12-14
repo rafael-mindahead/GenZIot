@@ -1,0 +1,5 @@
+langgraph>=1,<2
+langchain-openai>=1,<2
+mcp>=1.12,<2
+pydantic>=2.10,<3
+pytest>=8,<10
